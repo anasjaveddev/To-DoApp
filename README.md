@@ -1,2 +1,14 @@
-# ToDo-app
-A dynamic to-do list web app built using HTML, CSS, and JavaScript with features to add and remove tasks in real-time.
+# To-Do App
+
+A simple to-do list web app built with HTML, CSS, and JavaScript.
+
+## Features
+
+* Add tasks
+* Delete tasks
+
+## Technologies
+
+* HTML
+* CSS
+* JavaScript
